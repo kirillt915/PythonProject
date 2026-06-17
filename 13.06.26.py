@@ -68,5 +68,5 @@ print(num3)
 
 print(str({'Hello':'world!!!'}))'''
 
-num3 = bool([0])
-print(num3)
+# num3 = bool([0])
+# print(num3)
