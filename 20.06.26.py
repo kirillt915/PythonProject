@@ -106,11 +106,164 @@ if ((user % 4 == 0) and (user % 100 != 0)):
 else:
     print('ne visokosniy')'''
 
-user_input = int(input())
+'''user_input = int(input())
 a = user_input // 100
 b = (user_input /10) % 10
 c = user_input % 10
 
 if (a % 2 == 1 and a != 9) or (b % 2 == 1 and b != 9) or (c % 2 == 1 and c != 9):
-    print(user_input)
+    print(user_input)'''
 
+'''num = int(input('Number: '))
+a = num // 100
+b = num % 100 // 10
+c = num % 10 % 10
+
+cnt = 0
+
+if a % 5 == 0 or a % 2 == 0:
+    cnt += 1
+if b % 5 == 0 or b % 2 == 0:
+    cnt += 1
+if c % 5 == 0 or c % 2 == 0:
+    cnt += 1
+if cnt >= 2:
+    print(num)
+else:
+    print(num + 1)'''
+
+'''
+Напишите программу, для вычисления корней квадратного уравнения вида: ax2+bx+c=0, которая принимает от пользователя 
+значения коэффициентов a, b и c, причем с проверкой условия: a≠0.
+
+from math import sqrt
+a, b, c = float(input('1st: ')), float(input('2nd: ')), float(input('3rd: '))
+if a == 0:
+    print('уравнение не квадратное')
+D = b ** 2 - 4 * a * c
+D_sqrt = 0
+if D < 0:
+    print('нет решений')
+elif D == 0:
+
+    print((-b)/(2*a))
+else:
+    D_sqrt = sqrt(D)
+    x1 = (-b - D_sqrt)/(2*a)
+    x2 = (-b + D_sqrt)/(2*a)
+    print(x1, x2)'''
+
+'''match <выражение>:
+    case <шаблон1>:
+        <Действие1>
+    case _:
+        <Действие по умолчанию>
+        
+value = 3
+match value:
+    case 1 | 2:
+        print("Один или два")
+    case 3 | 4:
+        print('Три или четыре')
+    case _:
+        print("Другое значение")
+
+match value:
+    case x:
+        print(x)'''
+
+
+'''point = (0,0)
+
+match point:
+    case (0,0):
+        print('In start')
+    case (0, y):
+        print(0,y)
+    case (x, 0):
+        print(x,0)
+    case(x,y):
+        print('random')'''
+
+
+'''value = int(input(': '))
+
+match value:
+    case x if x > 0:
+        print(x,' - more than zero')
+    case x if x < 0:
+        print(x,' - less than zero')
+    case _:
+        print('zero')'''
+
+
+'''value = int(input(': '))
+data = value / 10 if value > 10 else value % 10
+print(type(data))'''
+
+'''month = int(input(': '))
+match month:
+    case 1 | 3 | 5 | 7 | 8 | 10 | 12:
+        print(31)
+    case 4 | 6 | 9 | 11:
+        print(30)
+    case 2:
+        print(28)
+    case _:
+        print('Alarm')'''
+
+"""age = int(input(': '))
+match age:
+    case x if x < 7:
+        print('Дошкольник')
+    case x if x >= 7 and x < 18:
+        print("Школьник")
+    case x if x >= 18 and x < 22:
+        print('Студент')
+    case x if x >= 22 and x < 65:
+        print('Рабочий')
+    case _:
+        print("Пенсионер")"""
+
+
+'''CALCULATOR
+
+operation = input('Operation: ')
+first = float(input('First: '))
+second = float(input('Second: '))
+
+if operation == '+':
+    print(first + second)
+
+elif operation == '-':
+    print(first - second)
+
+elif operation == '*':
+    print(first * second)
+
+elif operation == '/':
+    print(first / second)'''
+
+"""
+Пользователь вводит координаты точки (x, y). Используя match-case, определите, в какой четверти координатной плоскости 
+находится точка, или на какой оси.
+"""
+
+x = int(input())
+y = int(input())
+
+match (x,y):
+    case (0,0):
+        print('Начало координат')
+    case (0, _):
+        print('Точка на оси Оу')
+    case (_, 0):
+        print('Точка на оси Ох')
+    case (x,y) if x > 0 and y > 0:
+        print('Первая четверть')
+    case (x, y) if x > 0 and y < 0:
+        print('Четвертая четверть')
+    case (x, y) if x < 0 and y > 0:
+        print('Вторая четверть')
+    case (x, y) if x < 0 and y < 0:
+        print('Третья четверть')
