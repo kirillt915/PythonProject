@@ -460,7 +460,8 @@ balls = bonus // 100
 if balls > 20:
     balls = 20
 print(price * (1 - (balls / 100)), balls * 100, balls)'''
-num = 88
+
+'''num = 88
 flag = True
 user = int(input())
 tries = 3
@@ -478,7 +479,92 @@ while flag:
             user = int(input())
     else:
         print('попытки кончились')
-        break
+        break'''
+
+'''a = abs(int(input('Number: ')))
+k = 0
+while a != 0:
+    k += a % 10
+    a = a // 10
+print(k)'''
+
+'''a = input()
+counter = 0
+summ = 0
+while counter < len(a):
+    summ += int(a[counter])
+    counter += 1
+print(summ)'''
+
+'''n = int(input())
+f = 0
+list_1 = []
+while n != f:
+    f +=1
+    if n % f == 0:
+        print(f)'''
+
+'''
+Выведите квадраты чисел от 1 до 10. Если квадрат больше 50, остановите цикл. 
+Если цикл завершился полностью, выведите "Все квадраты меньше 50".
+
+a = 1
+s = 0
+flag = False
+while a != 10:
+    if a**2 <= 50:
+        print(a**2)
+        a += 1
+    else:
+        break'''
+
+'''
+Пользователь вводит число. Определите, является ли оно простым. Если да, выведите "Простое", иначе — "Составное".
+Простым называется число, которое делится только на 1 и на самого себя
+
+n = int(input())
+if n > 1:
+    g = 1
+    flag = False
+    while n - 1 > g:
+        g += 1
+        if n % g == 0:
+            flag = True
+
+if flag and n != 1 and n != 2:
+    print('Число составное')
+else:
+    print('Простое')'''
+
+'''user = input()
+count = 0
+string = ''
+if len(user) >= 5:
+    while count < 5:
+        string += user[count]
+        count += 1
+    print(string)
+else:
+    print('Строка слишком короткая')'''
+
+n = int(input())
+count1 = 0
+count2 = 0
+while n != 0:
+    if n%2 == 0:
+        count1 += 1
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
